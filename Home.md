@@ -1,16 +1,23 @@
 Welcome to the myDictionary wiki!
 
-**myDictionary** is English language learning program
+**myDictionary** is an English language learning program
 
 You can keep a dictionary 
 
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/MainPage.png)
+Light mode
 
-Add new words
+![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/main_menu_light.png)
 
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/NewWordAdding.png)
+Dark mode
 
-Get random word and it`s translation
+![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/main_menu_dark.png)
 
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/RandomWordMessage.png)
+Knowledge test of added unlearned words
 
+Light mode
+
+![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_light.png)
+
+Dark mode
+
+![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_dark.png)
