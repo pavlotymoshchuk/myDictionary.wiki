@@ -4,13 +4,9 @@ Welcome to the myDictionary wiki!
 
 You can keep a dictionary 
 
-Light mode
-
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/main_menu_light.png)
-
-Dark mode
-
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/main_menu_dark.png)
+| Light mode | Dark mode |
+| ---------- | --------- |
+| ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/main_menu_light.png) | ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/main_menu_dark.png) |
 
 Knowledge test of added unlearned words
 
