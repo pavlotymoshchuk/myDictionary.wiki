@@ -10,14 +10,13 @@ You can keep a dictionary
 
 Knowledge test of added unlearned words
 
-Light mode
+| | Light mode | Dark mode |
+| --- | --- | --- |
+| Random word and four variants of translate | ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_light.png) | ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_dark.png) |
+| If it choose the correct variant of translate | ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/correct_rand_word_light.png) | ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/correct_rand_word_dark.png) |
+| If it choose the wrong variant of translate | ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/wrong_rand_word_light.png) | ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/wrong_rand_word_dark.png) |
 
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_light.png)
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/correct_rand_word_light.png)
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/wrong_rand_word_light.png)
 
-Dark mode
 
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_dark.png)
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/correct_rand_word_dark.png)
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/wrong_rand_word_dark.png)
+
+
