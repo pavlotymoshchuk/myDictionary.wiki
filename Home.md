@@ -18,9 +18,14 @@ Light mode
 
 ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_light.png)
 ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/correct_rand_word_light.png)
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_light.png)
+![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/wrong_rand_word_light.png)
 
 Dark mode
 
+***
+
+***
+
 ![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_dark.png)
-![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/rand_word_light.png)
+![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/correct_rand_word_dark.png)
+![](https://github.com/pavlotymoshchuk/myDictionary/blob/master/Wiki/wrong_rand_word_dark.png)
